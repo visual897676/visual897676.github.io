@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abdul Rehman Ali Sagheer — Cybersecurity & Network Portfolio</title>
+
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+  <!-- Google Fonts: JetBrains Mono + Syne -->
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;700&family=Playfair+Display:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Animated grid background -->
+  <div class="bg-grid"></div>
+  <!-- Scanline overlay -->
+  <div class="scanlines"></div>
+
+  <!-- ═══════════════════════ HEADER ═══════════════════════ -->
+  <header id="header">
+    <div class="container nav-bar">
+      <div class="logo">
+        <span class="logo-bracket">[</span>
+        Rehman<span class="logo-dot">.sec</span>
+        <span class="logo-bracket">]</span>
+        <span class="logo-cursor">_</span>
+      </div>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link"><span class="nav-num">01.</span>Home</a>
+        <a href="#education" class="nav-link"><span class="nav-num">02.</span>Education</a>
+        <a href="#skills" class="nav-link"><span class="nav-num">03.</span>Skills</a>
+        <a href="#projects" class="nav-link"><span class="nav-num">04.</span>Projects</a>
+        <a href="#certifications" class="nav-link"><span class="nav-num">05.</span>Certs</a>
+        <a href="#contact" class="nav-link"><span class="nav-num">06.</span>Contact</a>
+
+        <button class="mode-toggle" id="modeToggle" aria-label="Toggle theme">
+          <i class="fas fa-sun" id="sunIcon"></i>
+          <i class="fas fa-moon" id="moonIcon"></i>
+          <span class="toggle-track"></span>
+        </button>
+      </nav>
+
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile nav overlay -->
+  <div class="mobile-nav" id="mobileNav">
+    <button class="mobile-nav-close" id="mobileNavClose"><i class="fas fa-times"></i></button>
+    <a href="#home" class="mobile-nav-link">Home</a>
+    <a href="#education" class="mobile-nav-link">Education</a>
+    <a href="#skills" class="mobile-nav-link">Skills</a>
+    <a href="#projects" class="mobile-nav-link">Projects</a>
+    <a href="#certifications" class="mobile-nav-link">Certs</a>
+    <a href="#contact" class="mobile-nav-link">Contact</a>
+  </div>
+
+  <main>
+
+    <!-- ═══════════════════════ HERO ═══════════════════════ -->
+    <section id="home" class="hero">
+      <div class="container hero-container">
+
+        <!-- LEFT: Text content -->
+        <div class="hero-content">
+
+          <!-- Role badge -->
+          <div class="hero-role-badge">
+            <i class="fas fa-shield-alt"></i>
+            Cybersecurity & Network Professional
+          </div>
+
+          <!-- Name -->
+          <h1 class="hero-name">Abdul Rehman<br><span class="hero-name-accent">Ali Sagheer</span></h1>
+
+          <!-- Subtitle with typing -->
+          <p class="hero-subtitle">
+            <span id="typedText"></span><span class="type-cursor">|</span>
+          </p>
+
+          <!-- Clean bio -->
+          <p class="hero-bio">
+            Dedicated Cybersecurity undergraduate at <strong>COMSATS University Islamabad</strong> with a strong foundation in network analysis, firewall management, and ethical hacking. Skilled in <strong>Wireshark</strong> and <strong>Cisco Packet Tracer</strong>, currently pursuing <strong>CCNA</strong> and <strong>CompTIA Network+</strong>.
+          </p>
+
+          <!-- Competency chips -->
+          <div class="competency-grid">
+            <span class="comp-chip"><i class="fas fa-search"></i> Packet Analysis</span>
+            <span class="comp-chip"><i class="fas fa-network-wired"></i> Network Topology</span>
+            <span class="comp-chip"><i class="fas fa-fire"></i> Firewall Config</span>
+            <span class="comp-chip"><i class="fas fa-user-secret"></i> Ethical Hacking</span>
+            <span class="comp-chip"><i class="fab fa-linux"></i> Linux Admin</span>
+            <span class="comp-chip"><i class="fas fa-binoculars"></i> Passive Recon</span>
+          </div>
+
+          <!-- CTA row -->
+          <div class="hero-cta-group">
+            <span class="availability-badge">
+              <span class="pulse-dot"></span>
+              Open to Opportunities
+            </span>
+            <a href="#contact" class="cta-btn">
+              <i class="fas fa-paper-plane"></i> Get in Touch
+            </a>
+          </div>
+
+        </div>
+
+        <!-- RIGHT: Profile image (unchanged) -->
+        <div class="hero-graphic">
+          <div class="img-wrapper">
+            <div class="img-frame"></div>
+            <img
+              src="https://images.unsplash.com/photo-1562813733-b31f71025d54?q=80&w=2070&auto=format&fit=crop"
+              alt="Abdul Rehman Ali Sagheer — Cybersecurity Professional"
+              class="hero-image"
+            >
+            <div class="img-overlay"></div>
+          </div>
+          <div class="img-stats">
+            <div class="stat-item">
+              <span class="stat-val">01+</span>
+              <span class="stat-lbl">Yr Studying</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-val">3+</span>
+              <span class="stat-lbl">Projects</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-val">1+</span>
+              <span class="stat-lbl">Certs</span>
+            </div>
+          </div>
+          <div class="image-caption">
+            <i class="fas fa-shield-alt"></i> Securing Networks · Ethical Hacking
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ═══════════════════════ EDUCATION ═══════════════════════ -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">// 02. education</span>
+          <h2>Academic <span class="accent-word">Background</span></h2>
+          <div class="header-line"></div>
+        </div>
+
+        <div class="education-grid">
+
+          <div class="edu-card reveal">
+            <div class="edu-year-badge">2024–2028</div>
+            <div class="edu-icon-wrap">
+              <i class="fas fa-graduation-cap"></i>
+            </div>
+            <div class="edu-content">
+              <h3>B.Sc. Cybersecurity</h3>
+              <p class="edu-institute"><i class="fas fa-university"></i> COMSATS University Islamabad</p>
+              <p class="edu-detail">Network Analysis · Firewall Management · Ethical Hacking</p>
+            </div>
+            <div class="card-glow"></div>
+          </div>
+
+          <div class="edu-card reveal">
+            <div class="edu-year-badge">2021–2023</div>
+            <div class="edu-icon-wrap">
+              <i class="fas fa-school"></i>
+            </div>
+            <div class="edu-content">
+              <h3>FSc Pre-Medical</h3>
+              <p class="edu-institute"><i class="fas fa-university"></i> Azan College, Kotli (AJK)</p>
+              <p class="edu-detail">Science foundation — transitioned to technology</p>
+            </div>
+            <div class="card-glow"></div>
+          </div>
+
+          <div class="edu-card reveal">
+            <div class="edu-year-badge">2017–2021</div>
+            <div class="edu-icon-wrap">
+              <i class="fas fa-book-open"></i>
+            </div>
+            <div class="edu-content">
+              <h3>Matriculation</h3>
+              <p class="edu-institute"><i class="fas fa-university"></i> Iqra College of Excellence, Kotli (AJK)</p>
+              <p class="edu-detail">Core academics — early academic excellence</p>
+            </div>
+            <div class="card-glow"></div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════ SKILLS ═══════════════════════ -->
+    <section id="skills" class="section section-dark">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">// 03. skills</span>
+          <h2>Technical <span class="accent-word">Arsenal</span></h2>
+          <div class="header-line"></div>
+        </div>
+
+        <div class="skills-container">
+
+          <div class="skill-card reveal">
+            <div class="skill-card-header">
+              <div class="skill-icon-box"><i class="fas fa-code"></i></div>
+              <h3>Languages</h3>
+            </div>
+            <div class="skill-chips">
+              <span class="skill-chip">Python</span>
+              <span class="skill-chip">Java</span>
+              <span class="skill-chip">C++</span>
+              <span class="skill-chip">HTML</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-card-header">
+              <div class="skill-icon-box"><i class="fas fa-network-wired"></i></div>
+              <h3>Networking Tools</h3>
+            </div>
+            <div class="skill-chips">
+              <span class="skill-chip">Wireshark</span>
+              <span class="skill-chip">Cisco Packet Tracer</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-card-header">
+              <div class="skill-icon-box"><i class="fas fa-shield-alt"></i></div>
+              <h3>Security</h3>
+            </div>
+            <div class="skill-chips">
+              <span class="skill-chip">Firewalls</span>
+              <span class="skill-chip">Reconnaissance</span>
+              <span class="skill-chip">Ethical Hacking</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-card-header">
+              <div class="skill-icon-box"><i class="fas fa-microchip"></i></div>
+              <h3>Operating Systems</h3>
+            </div>
+            <div class="skill-chips">
+              <span class="skill-chip">Linux</span>
+              <span class="skill-chip">Windows</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════ CERTIFICATIONS ═══════════════════════ -->
+    <section id="certifications" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">// 05. certifications</span>
+          <h2>Security <span class="accent-word">Credentials</span></h2>
+          <div class="header-line"></div>
+        </div>
+
+        <div class="certs-grid">
+
+          <div class="cert-card reveal">
+            <div class="cert-icon-wrap completed-icon">
+              <i class="fas fa-check-circle"></i>
+            </div>
+            <div class="cert-body">
+              <h3>TryHackMe – Pre Security</h3>
+              <p>Foundational security concepts and hands-on CTF labs in a real hacking environment.</p>
+              <div class="cert-footer">
+                <span class="cert-status completed">
+                  <i class="fas fa-check"></i> Completed
+                </span>
+                <span class="cert-platform">TryHackMe</span>
+              </div>
+            </div>
+            <div class="cert-bar completed-bar"></div>
+          </div>
+
+          <div class="cert-card reveal">
+            <div class="cert-icon-wrap progress-icon">
+              <i class="fas fa-circle-notch fa-spin"></i>
+            </div>
+            <div class="cert-body">
+              <h3>CCNA v1 — Cisco Certified Network Associate</h3>
+              <p>Routing & Switching, Network Fundamentals, IP Connectivity and Services.</p>
+              <div class="cert-footer">
+                <span class="cert-status in-progress">
+                  <i class="fas fa-spinner fa-pulse"></i> In Progress
+                </span>
+                <span class="cert-platform">Cisco</span>
+              </div>
+            </div>
+            <div class="cert-bar progress-bar-fill"></div>
+          </div>
+
+          <div class="cert-card reveal">
+            <div class="cert-icon-wrap prep-icon">
+              <i class="fas fa-book-open"></i>
+            </div>
+            <div class="cert-body">
+              <h3>CompTIA Network+</h3>
+              <p>Network Infrastructure, Operations, Security — preparing for exam.</p>
+              <div class="cert-footer">
+                <span class="cert-status preparing">
+                  <i class="fas fa-clock"></i> Preparing
+                </span>
+                <span class="cert-platform">CompTIA</span>
+              </div>
+            </div>
+            <div class="cert-bar prep-bar"></div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════ PROJECTS ═══════════════════════ -->
+    <section id="projects" class="section section-dark">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">// 04. projects</span>
+          <h2>Academic <span class="accent-word">Projects</span></h2>
+          <div class="header-line"></div>
+        </div>
+
+        <div class="projects-grid">
+
+          <!-- Project 1 -->
+          <div class="project-card reveal">
+            <div class="project-preview net-bg">
+              <div class="project-preview-content">
+                <span class="preview-icon">📡</span>
+                <div class="preview-lines">
+                  <div class="pline"></div><div class="pline short"></div><div class="pline"></div>
+                </div>
+              </div>
+              <div class="project-num">01</div>
+            </div>
+            <div class="project-body">
+              <h3>Network Traffic Analysis using Wireshark</h3>
+              <p>Captured and analyzed live network packets to identify TCP/IP protocols and suspicious traffic patterns in real environments.</p>
+              <div class="project-tech">
+                <span>Wireshark</span>
+                <span>Packet Analysis</span>
+                <span>TCP/IP</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/visual897676" class="project-link-btn" target="_blank" rel="noopener noreferrer">
+                  <i class="fab fa-github"></i> View on GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="project-card reveal">
+            <div class="project-preview net2-bg">
+              <div class="project-preview-content">
+                <span class="preview-icon">🌐</span>
+                <div class="preview-lines">
+                  <div class="pline"></div><div class="pline short"></div><div class="pline"></div>
+                </div>
+              </div>
+              <div class="project-num">02</div>
+            </div>
+            <div class="project-body">
+              <h3>Multi-Layer Network Design — Cisco Packet Tracer</h3>
+              <p>Designed and simulated a VLAN-based enterprise network topology with full routing protocols and ACL configurations.</p>
+              <div class="project-tech">
+                <span>Cisco Packet Tracer</span>
+                <span>VLAN</span>
+                <span>Routing</span>
+                <span>ACL</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/visual897676" class="project-link-btn" target="_blank" rel="noopener noreferrer">
+                  <i class="fab fa-github"></i> View on GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="project-card reveal">
+            <div class="project-preview net3-bg">
+              <div class="project-preview-content">
+                <span class="preview-icon">🛡️</span>
+                <div class="preview-lines">
+                  <div class="pline"></div><div class="pline short"></div><div class="pline"></div>
+                </div>
+              </div>
+              <div class="project-num">03</div>
+            </div>
+            <div class="project-body">
+              <h3>Firewall Config & Passive Reconnaissance Lab</h3>
+              <p>Configured advanced firewall rules and explored passive OSINT reconnaissance techniques in a controlled lab environment.</p>
+              <div class="project-tech">
+                <span>Linux</span>
+                <span>Firewalls</span>
+                <span>Reconnaissance</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/visual897676" class="project-link-btn" target="_blank" rel="noopener noreferrer">
+                  <i class="fab fa-github"></i> View on GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════ CONTACT ═══════════════════════ -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">// 06. contact</span>
+          <h2>Let's <span class="accent-word">Connect</span></h2>
+          <div class="header-line"></div>
+        </div>
+
+        <div class="contact-wrapper">
+          <div class="contact-intro">
+            <p>I'm actively looking for opportunities in <span class="t-hl">cybersecurity</span> and <span class="t-hl">network engineering</span>. Whether you have a project, opportunity, or just want to talk tech — my inbox is open.</p>
+          </div>
+
+          <div class="contact-grid">
+
+            <a href="mailto:abdulrehmanalisagheer88@gmail.com" class="contact-item reveal">
+              <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+              <div class="contact-text">
+                <span class="contact-label">Email</span>
+                <span class="contact-val">abdulrehmanalisagheer88@gmail.com</span>
+              </div>
+              <i class="fas fa-arrow-right contact-arrow"></i>
+            </a>
+
+            <a href="tel:+923498975486" class="contact-item reveal">
+              <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+              <div class="contact-text">
+                <span class="contact-label">Phone</span>
+                <span class="contact-val">+92 349 897 5486</span>
+              </div>
+              <i class="fas fa-arrow-right contact-arrow"></i>
+            </a>
+
+            <div class="contact-item reveal no-link">
+              <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div class="contact-text">
+                <span class="contact-label">Location</span>
+                <span class="contact-val">Rawalpindi / Islamabad, Pakistan</span>
+              </div>
+            </div>
+
+            <a href="https://github.com/visual897676" target="_blank" rel="noopener noreferrer" class="contact-item reveal">
+              <div class="contact-icon"><i class="fab fa-github"></i></div>
+              <div class="contact-text">
+                <span class="contact-label">GitHub</span>
+                <span class="contact-val">github.com/visual897676</span>
+              </div>
+              <i class="fas fa-arrow-right contact-arrow"></i>
+            </a>
+
+            <a href="https://www.linkedin.com/in/abdul-rehman-992053339/" target="_blank" rel="noopener noreferrer" class="contact-item reveal">
+              <div class="contact-icon"><i class="fab fa-linkedin"></i></div>
+              <div class="contact-text">
+                <span class="contact-label">LinkedIn</span>
+                <span class="contact-val">Abdul Rehman Ali Sagheer</span>
+              </div>
+              <i class="fas fa-arrow-right contact-arrow"></i>
+            </a>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════ FOOTER ═══════════════════════ -->
+  <footer>
+    <div class="container footer-content">
+      <div class="footer-logo">
+        <span class="logo-bracket">[</span>Rehman<span class="logo-dot">.sec</span><span class="logo-bracket">]</span>
+      </div>
+      <p class="footer-copy">© 2025 Abdul Rehman Ali Sagheer · Cybersecurity & Network Professional</p>
+      <p class="footer-tagline">
+        <span class="t-prompt">$</span> // ethical_hacking · network_defense · continuous_learning
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
